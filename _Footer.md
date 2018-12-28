@@ -1,0 +1,1 @@
+# * Programa programado en Bash para sistemas GNU/LINUX basados en Debian.
