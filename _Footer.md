@@ -1,1 +1,1 @@
-# * Programa programado en Bash para sistemas GNU/LINUX basados en Debian.
+# * Program programmed in Bash for GNU / LINUX systems based on Debian.
