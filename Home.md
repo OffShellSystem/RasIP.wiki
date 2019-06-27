@@ -1,4 +1,4 @@
-![](https://giphy.com/gifs/internet-surfing-IwTWTsUzmIicM/fullscreen)
+![](https://giphy.com/gifs/internet-surfing-IwTWTsUzmIicM)
 # Welcome to the **OffShell System**. 
 ![](https://i.ytimg.com/vi/CIZjNYh3a7o/maxresdefault.jpg)
 ## Wiki of the **RasIP** program.
